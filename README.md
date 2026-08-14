@@ -22,21 +22,29 @@ The skills follow the Agent Skills directory format and can be installed in any 
 
 ## Install
 
-Preview changes:
+Run `install.cmd` on Windows, `./install.ps1` in PowerShell, or `./install.sh` on macOS/Linux. The guided session asks whether to install globally or into a workspace, resolves conflicts, displays the full plan, and then asks `Apply these changes? [Y/n]`. The default answer is yes, but only after the preview.
+
+Preview without applying:
 
 ```bash
 ./install.sh
 ```
 
-Apply them:
+Run the guided install after preview:
 
 ```bash
 ./install.sh --apply
 ```
 
-The installer links the skills into Codex and Claude user skill directories. It does not install a personal policy or schedule reports.
+For a conflict, choose **merge**, **replace**, or **cancel**. Merge adds missing public skill files and, on later runs, shows a diff of each managed update before applying it; replace saves a restorable backup; cancel changes nothing. The public installer installs public skills only—it never installs private profiles, schedules, history policy, or model defaults.
 
-Windows users can run `install.ps1` in preview mode and pass `-Apply` after reviewing the plan.
+Undo uses the same preview-first flow:
+
+```bash
+./uninstall.sh --apply
+```
+
+Installation state and backups are local, separate from the private profile installer, and never committed.
 
 ## Privacy and control
 
