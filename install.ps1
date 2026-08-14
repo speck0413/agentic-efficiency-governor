@@ -28,4 +28,3 @@ if ($Apply) {
 } else {
     Write-Host "Preview only. Re-run with -Apply to make these changes."
 }
-

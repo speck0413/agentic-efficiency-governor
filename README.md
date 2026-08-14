@@ -42,4 +42,3 @@ Keep personal thresholds, history-consent choices, schedules, and private hardwa
 ## Inspiration
 
 The package combines concrete execution budgets with the lean, evaluation-first harness posture described by Nate B. Jones' OB1 agentic-harness work. See `NOTICE.md`.
-

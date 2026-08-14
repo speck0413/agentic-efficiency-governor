@@ -38,4 +38,3 @@ On the first weekly review of a month, include an eight-week trend section. On t
 - Present proposed policy or automation edits as a reviewable change set.
 - Ask the user before modifying any skill, global profile, threshold, automation, permission, retention setting, or report schedule.
 - Record the user's accepted or rejected decisions only after approval.
-

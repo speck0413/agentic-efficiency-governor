@@ -12,4 +12,3 @@ Consult the user before:
 - making an irreversible or difficult-to-recover change.
 
 An automation may collect approved telemetry, write its requested report, and recommend changes. It must not apply those recommendations without fresh approval.
-

@@ -11,4 +11,3 @@ Produce a concise Markdown report with:
 7. **Unknowns** — missing telemetry and claims that cannot be established.
 
 Do not equate raw or cached token telemetry with billing unless the provider explicitly documents that relationship for the observed plan.
-

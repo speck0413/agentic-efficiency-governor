@@ -55,4 +55,3 @@ For each large milestone, record only:
 - exact next milestone.
 
 Keep the handoff small enough for a fresh agent to continue without the transcript.
-

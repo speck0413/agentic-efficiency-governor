@@ -14,4 +14,3 @@ Use these as conservative defaults, not immutable rules.
 | Validation | Targeted, then subsystem | Full suite at milestone or release boundary |
 
 When a provider exposes usage limits, record an observed snapshot before large work. Warn when the remaining allowance is low, but do not treat an estimate as an entitlement guarantee.
-

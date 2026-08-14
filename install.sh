@@ -42,4 +42,3 @@ if [[ "$apply" == true ]]; then
 else
   echo "Preview only. Re-run with --apply to make these changes."
 fi
-

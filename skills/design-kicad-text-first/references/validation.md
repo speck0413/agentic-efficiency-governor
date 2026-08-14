@@ -29,4 +29,3 @@ Discover the installed CLI version and command syntax before invoking commands. 
 - Generate fabrication outputs in a clean release directory.
 - Create a manifest containing file hashes.
 - Perform a human visual review of schematic readability, PCB geometry, fabrication layers, and assembly outputs.
-

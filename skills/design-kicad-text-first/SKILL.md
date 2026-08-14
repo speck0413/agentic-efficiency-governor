@@ -50,4 +50,3 @@ Always reserve a final human visual review for readability, mechanical sense, as
 - Reconcile BOM, footprints, pin maps, constraints, and fabrication manifest.
 - Summarize changes and residual risks in text.
 - Consult the user before generating or releasing manufacturing outputs unless release was explicitly requested.
-

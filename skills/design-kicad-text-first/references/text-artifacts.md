@@ -18,4 +18,3 @@ Use only the artifacts relevant to the project.
 | `fabrication-manifest.txt` | Expected release outputs and hashes |
 
 Do not create every file by ceremony. Add one when it prevents ambiguity, repeated rediscovery, or visual inspection.
-
