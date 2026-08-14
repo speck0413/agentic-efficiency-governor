@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up Code Navigation"
+  short_description: "Plan portable code-navigation tooling"
+  default_prompt: "Use $setup-code-navigation to assess and plan code-navigation tooling."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Navigation"
+  short_description: "Semantic and structural code navigation"
+  default_prompt: "Use $code-navigation-text-first to map related code before editing."

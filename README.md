@@ -8,12 +8,15 @@ A portable Agent Skills package for bounded agent execution, privacy-aware effic
 - Already using agents heavily: follow [Create a personal policy](guides/personal-policy.md#path-b-experienced-users) to tune rules from measured patterns.
 - Want a weekly review: see [Schedule efficiency reviews](guides/scheduling.md). Use one scheduler as the report owner, even if you use both Codex and Claude.
 - Want cost-aware model choices without memorizing model tiers: see [Consent-first model routing](guides/model-routing.md).
+- Need efficient code discovery across languages: see [Code navigation](guides/code-navigation.md) and use the companion setup skill to enable only the language lanes you need.
 
 ## Included skills
 
 - `govern-agentic-work`: budgets context, model effort, delegation, retries, consent, and validation.
 - `review-agentic-efficiency`: produces advisory weekly and long-term usage reviews from local metadata.
 - `design-kicad-text-first`: uses KiCad source files and deterministic reports before visual evidence.
+- `code-navigation-text-first`: uses semantic/project relationships, structural search, and bounded source windows before broad text scans.
+- `setup-code-navigation`: produces a portable, consent-first plan for enabling language-aware navigation.
 
 The skills follow the Agent Skills directory format and can be installed in any compatible client. Product-specific UI metadata is optional and isolated under each skill's `agents/` directory.
 
