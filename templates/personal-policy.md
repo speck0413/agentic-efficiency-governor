@@ -14,6 +14,7 @@ Replace bracketed values, delete irrelevant sections, and keep this file private
 - Show the exact proposed diff or action before approval.
 - Never treat prior approval as permanent authority for a materially different action.
 - When model or route choice is material, use a native decision picker if available; otherwise ask one compact question with the recommended route first. Do not repeat it unless scope or evidence materially changes.
+- Make the smallest reversible change that satisfies the request. Preserve unrelated work and explain any scope expansion before changing it.
 
 ## Privacy
 

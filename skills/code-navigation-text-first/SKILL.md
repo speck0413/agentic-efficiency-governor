@@ -45,10 +45,17 @@ Do not claim semantic completeness from Ctags or the fallback map. They are inve
 - When a symbol has dynamic dispatch, generated code, reflection, macros, conditional compilation, or host-driven execution, mark the relationship as partial and identify the next validation step.
 - Before a cross-file edit, enumerate the likely call/reference and test impact. Validate via the relevant build, analyzer, or focused test afterward.
 
+## Minimal Code Change Gate
+
+Before a nontrivial code edit, state the expected files and change surface. Reuse the existing local pattern and make the smallest patch that meets the request.
+
+- Do not perform opportunistic refactors, renames, reformatting, generated-file churn, or unrelated documentation changes.
+- Treat each file beyond the expected set as a scope expansion: state why it is necessary before editing it.
+- Inspect the diff before validation. Preserve unrelated user changes and do not restore or overwrite them.
+
 ## Resources
 
 - Read [navigation-layers.md](references/navigation-layers.md) when deciding which evidence is authoritative.
 - `scripts/detect_code_navigation.py` inventories language lanes and available local tools without installing anything.
 - `scripts/relationship_map.py` emits a deterministic coarse relationship map.
 - `scripts/bounded_read.py` returns a bounded, line-numbered source window as JSON.
-

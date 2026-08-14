@@ -25,6 +25,7 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
 - Give each delegated worker one deliverable, a compact evidence contract, and a stopping condition. Prevent recursive delegation.
 - Read the smallest relevant file set. Filter command output and save full logs outside conversation context.
 - Prefer structured text, diffs, counts, reports, and machine-readable artifacts over screenshots or pasted files.
+- Make the smallest reversible change that satisfies the requested outcome. Preserve unrelated user work; do not add cleanup, reformatting, regeneration, or adjacent improvements unless they are necessary evidence-backed scope expansion.
 - Before consuming an image, state the question it answers and why text or structured data cannot answer it. Use the smallest useful crop and detail level.
 - Separate discovery, decision, implementation, and verification when work is large. Start fresh context at milestone boundaries.
 - Edit or rewind a mistaken request instead of appending a correction when the rejected branch has no retained value. Start a clean task when work changes; carry only the accepted result and concise handoff.

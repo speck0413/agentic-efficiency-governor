@@ -11,6 +11,7 @@ Use these as conservative defaults, not immutable rules.
 | Tool output in context | Summaries, normally under 200 lines | Save full logs and cite their path |
 | Visual evidence | None during routine iteration | Small crop for a declared spatial question |
 | Retry limit | Two attempts for one cause | Change strategy or consult the user |
+| Change scope | Smallest reversible necessary change | Explain any additional file, object, setting, or artifact touched |
 | Context compaction | Handoff boundary | Continue only after a deliberate decision |
 | Validation | Targeted, then subsystem | Full suite at milestone or release boundary |
 
