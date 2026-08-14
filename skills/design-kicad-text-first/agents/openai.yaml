@@ -1,0 +1,4 @@
+interface:
+  display_name: "Text-First KiCad Design"
+  short_description: "Design and verify KiCad from text evidence"
+  default_prompt: "Use $design-kicad-text-first to work on this KiCad design through text files and deterministic checks."

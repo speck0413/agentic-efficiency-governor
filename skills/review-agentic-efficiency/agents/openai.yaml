@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Efficiency Review"
+  short_description: "Analyze agent usage and recurring patterns"
+  default_prompt: "Use $review-agentic-efficiency to produce an advisory efficiency review without changing my system."

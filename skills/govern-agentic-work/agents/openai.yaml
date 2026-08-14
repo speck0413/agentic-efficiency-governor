@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agentic Work Governor"
+  short_description: "Bound long-running agent work safely"
+  default_prompt: "Use $govern-agentic-work to plan this task with bounded context, agents, retries, and validation."
