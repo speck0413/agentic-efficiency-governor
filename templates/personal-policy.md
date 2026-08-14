@@ -13,6 +13,7 @@ Replace bracketed values, delete irrelevant sections, and keep this file private
 - Ask before: [external communication, publishing, deletion, purchases, permission changes, schedule changes, standing policy changes].
 - Show the exact proposed diff or action before approval.
 - Never treat prior approval as permanent authority for a materially different action.
+- When model or route choice is material, use a native decision picker if available; otherwise ask one compact question with the recommended route first. Do not repeat it unless scope or evidence materially changes.
 
 ## Privacy
 

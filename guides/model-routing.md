@@ -6,7 +6,7 @@ The agent should teach model selection at the moment it matters, without silentl
 
 For medium or large work, the agent recommends the lowest capable route, explains why in one sentence, and asks the user to choose before expensive work begins. For small work, it proceeds without interruption.
 
-The agent must not switch the primary model itself. The user can keep the selected route or choose the recommendation. At a milestone, the agent may explain why the current route appears insufficient or excessive and ask again.
+The agent must not switch the primary model itself. The user can keep the selected route or choose the recommendation. At a milestone, the agent may explain why the current route appears insufficient or excessive and ask again only when material evidence changed.
 
 ## Tiers
 
@@ -21,11 +21,11 @@ Use platform-specific worker definitions to keep routine exploration and process
 
 ## What users see
 
+When the environment offers a native decision picker, use it and put the recommended route first. When it does not, use one compact text prompt:
+
 ```text
-Recommended route: Standard / medium
-Why: This is a focused implementation with normal validation.
-Alternative: Difficult / high if the first inspection finds cross-system ambiguity.
-Proceed with Standard, or keep your selected route?
+Recommended route: Standard / medium — focused implementation with normal validation.
+Keep your current route, choose the recommendation, or provide different direction.
 ```
 
 That is the entire lesson. Over time, users see the same vocabulary connected to real task shapes and outcomes.
@@ -33,6 +33,7 @@ That is the entire lesson. Over time, users see the same vocabulary connected to
 ## Safeguards
 
 - A manually selected model remains authoritative for that task.
+- Do not ask again after a choice unless the route, scope, or material evidence changes; then continue every safe action without redundant confirmation.
 - Maximum-compute modes require explicit current-task authorization.
 - Recommendations never apply themselves.
 - Weekly reports measure route outcomes and may propose policy changes, but never make them.

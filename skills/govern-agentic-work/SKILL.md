@@ -14,7 +14,7 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
    - Medium: one milestone with several changes. Declare a stop condition.
    - Large: multiple milestones, broad uncertainty, likely context growth, or expensive verification. Chain fresh sessions by milestone.
 2. State a compact budget before medium or large work: model posture, worker count, current milestone, validation tier, evidence limit, and stop condition.
-3. Classify the needed model route using [model-routing.md](references/model-routing.md). Before beginning medium or large work, recommend the lowest capable route and wait for the user's choice. Do not change the primary model yourself.
+3. Classify the needed model route using [model-routing.md](references/model-routing.md). Before beginning medium or large work, recommend the lowest capable route and wait for the user's choice. Do not change the primary model yourself. Use a native decision picker when the runtime exposes one; otherwise ask one concise text question with the recommended route first, then pause only when the choice is material.
 4. Use the least expensive capable model and reasoning level. Reserve maximum-capability reasoning for ambiguity, consequential decisions, and final review.
 5. Identify changes that require user approval under [consent-boundaries.md](references/consent-boundaries.md).
 6. Apply the defaults in [default-policy.md](references/default-policy.md) unless a user or organization policy overrides them.
@@ -44,6 +44,7 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
 - Do not begin another heavyweight task when one is already active unless the concurrency budget explicitly allows it.
 - Never apply recommendations from an efficiency review automatically.
 - Reassess model fit only at a milestone or after material evidence changes. Explain the reason and ask before recommending a different primary route.
+- Do not repeat a route question unless the selected route, scope, or material evidence has changed. After the user chooses, take every safe next action without another confirmation loop.
 
 ## Handoff
 
