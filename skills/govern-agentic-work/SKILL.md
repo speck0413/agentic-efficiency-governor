@@ -14,7 +14,7 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
    - Medium: one milestone with several changes. Declare a stop condition.
    - Large: multiple milestones, broad uncertainty, likely context growth, or expensive verification. Chain fresh sessions by milestone.
 2. State a compact budget before medium or large work: model posture, worker count, current milestone, validation tier, evidence limit, and stop condition.
-3. Classify the needed model route using [model-routing.md](references/model-routing.md). Before beginning medium or large work, recommend the lowest capable route and wait for the user's choice. Do not change the primary model yourself. Use a native decision picker when the runtime exposes one; otherwise ask one concise text question with the recommended route first, then pause only when the choice is material.
+3. Classify the needed model route using [model-routing.md](references/model-routing.md). If the current selected route already matches the recommendation, state the match and proceed without asking. Otherwise, before medium or large work, recommend the lowest capable route and wait for the user's choice. Do not change the primary model yourself. Use a native decision picker when the runtime exposes one; otherwise ask one concise text question with the recommended route first, then pause only when the choice is material.
 4. Use the least expensive capable model and reasoning level. Reserve maximum-capability reasoning for ambiguity, consequential decisions, and final review.
 5. Identify changes that require user approval under [consent-boundaries.md](references/consent-boundaries.md).
 6. Apply the defaults in [default-policy.md](references/default-policy.md) unless a user or organization policy overrides them.
@@ -27,6 +27,9 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
 - Prefer structured text, diffs, counts, reports, and machine-readable artifacts over screenshots or pasted files.
 - Before consuming an image, state the question it answers and why text or structured data cannot answer it. Use the smallest useful crop and detail level.
 - Separate discovery, decision, implementation, and verification when work is large. Start fresh context at milestone boundaries.
+- Edit or rewind a mistaken request instead of appending a correction when the rejected branch has no retained value. Start a clean task when work changes; carry only the accepted result and concise handoff.
+- For large sources, repeated revisions, or exact repeatable work, use `preflight-context-packet` to select passages, reuse exact accepted results, run deterministic recipes, and record available complete-job measurements.
+- Use deferred tool loading or tool search when the runtime exposes it and the catalog is large. Otherwise load/call only tools required by the task and keep results bounded.
 
 ## Validate
 

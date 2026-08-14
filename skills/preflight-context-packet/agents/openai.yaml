@@ -1,0 +1,4 @@
+interface:
+  display_name: "Preflight Context Packet"
+  short_description: "Reduce context before model work starts"
+  default_prompt: "Use $preflight-context-packet to prepare a small verified context packet for this task."

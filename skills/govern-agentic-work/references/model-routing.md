@@ -9,7 +9,13 @@ Classify a task before medium or large work. This is a recommendation and teachi
 | Difficult | ambiguity, architecture, hard debugging, security, or consequential review | high or xhigh |
 | Exceptional | a quality-critical problem with clear evidence that extra reasoning is warranted | max or Ultra |
 
-For a medium or large task, show one compact checkpoint before work begins:
+If the current selected route already matches the recommended route, do not interrupt. State the match and proceed:
+
+```text
+Recommended route: Standard / medium — matches current configuration; proceeding.
+```
+
+Only when the recommendation differs, show one compact checkpoint before work begins:
 
 ```text
 Recommended route: [tier / effort]

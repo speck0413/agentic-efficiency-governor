@@ -17,6 +17,7 @@ A portable Agent Skills package for bounded agent execution, privacy-aware effic
 - `design-kicad-text-first`: uses KiCad source files and deterministic reports before visual evidence.
 - `code-navigation-text-first`: uses semantic/project relationships, structural search, and bounded source windows before broad text scans.
 - `setup-code-navigation`: produces a portable, consent-first plan for enabling language-aware navigation.
+- `preflight-context-packet`: selects bounded sources, reuses exact accepted results, runs deterministic recipes, and records complete-job measurements.
 
 The skills follow the Agent Skills directory format and can be installed in any compatible client. Product-specific UI metadata is optional and isolated under each skill's `agents/` directory.
 
