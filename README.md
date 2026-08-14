@@ -7,6 +7,7 @@ A portable Agent Skills package for bounded agent execution, privacy-aware effic
 - New to AI agents: follow [Create a personal policy](guides/personal-policy.md#path-a-new-ai-agent-users) and begin with the conservative starter template.
 - Already using agents heavily: follow [Create a personal policy](guides/personal-policy.md#path-b-experienced-users) to tune rules from measured patterns.
 - Want a weekly review: see [Schedule efficiency reviews](guides/scheduling.md). Use one scheduler as the report owner, even if you use both Codex and Claude.
+- Want cost-aware model choices without memorizing model tiers: see [Consent-first model routing](guides/model-routing.md).
 
 ## Included skills
 

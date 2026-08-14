@@ -14,9 +14,10 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
    - Medium: one milestone with several changes. Declare a stop condition.
    - Large: multiple milestones, broad uncertainty, likely context growth, or expensive verification. Chain fresh sessions by milestone.
 2. State a compact budget before medium or large work: model posture, worker count, current milestone, validation tier, evidence limit, and stop condition.
-3. Use the least expensive capable model and reasoning level. Reserve maximum-capability reasoning for ambiguity, consequential decisions, and final review.
-4. Identify changes that require user approval under [consent-boundaries.md](references/consent-boundaries.md).
-5. Apply the defaults in [default-policy.md](references/default-policy.md) unless a user or organization policy overrides them.
+3. Classify the needed model route using [model-routing.md](references/model-routing.md). Before beginning medium or large work, recommend the lowest capable route and wait for the user's choice. Do not change the primary model yourself.
+4. Use the least expensive capable model and reasoning level. Reserve maximum-capability reasoning for ambiguity, consequential decisions, and final review.
+5. Identify changes that require user approval under [consent-boundaries.md](references/consent-boundaries.md).
+6. Apply the defaults in [default-policy.md](references/default-policy.md) unless a user or organization policy overrides them.
 
 ## Execute
 
@@ -42,6 +43,7 @@ Preserve outcome quality by budgeting execution instead of maximizing effort eve
 - At the first compaction or clear loss of focus, finish the current safe action and create a concise handoff. Ask before continuing a large phase in degraded context.
 - Do not begin another heavyweight task when one is already active unless the concurrency budget explicitly allows it.
 - Never apply recommendations from an efficiency review automatically.
+- Reassess model fit only at a milestone or after material evidence changes. Explain the reason and ask before recommending a different primary route.
 
 ## Handoff
 

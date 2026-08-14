@@ -7,6 +7,7 @@ Use these as conservative defaults, not immutable rules.
 | Worker count | One | Two bounded workers when streams are independent |
 | Recursive delegation | Disabled | User or organization must explicitly authorize |
 | Maximum-compute mode | Disabled | User must explicitly authorize |
+| Model routing | Recommend before medium/large work | User chooses primary route; workers may be pinned lower or higher |
 | Tool output in context | Summaries, normally under 200 lines | Save full logs and cite their path |
 | Visual evidence | None during routine iteration | Small crop for a declared spatial question |
 | Retry limit | Two attempts for one cause | Change strategy or consult the user |
