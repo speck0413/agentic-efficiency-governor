@@ -1,6 +1,6 @@
 # Schedule efficiency reviews
 
-Use a recurring task for the reminder and report, not for silently changing policy. Every run should collect approved metadata, compare prior periods, recommend adjustments, and stop before applying them.
+Automated reviews are off by default. First ask whether the user wants them enabled on this machine or account; a decline ends setup. If the user opts in, use a recurring task for the reminder and report, not for silently changing policy. Every run should collect approved metadata, compare prior periods, recommend adjustments, and stop before applying them.
 
 ## Choose one report owner
 
@@ -12,13 +12,13 @@ Recommended order:
 2. Use a cloud routine only when the inputs are already in an approved remote repository or connector.
 3. Use an operating-system or CI scheduler only when neither native scheduler fits.
 
-Store the approved task prompt in the private profile repository so every computer can recreate the task. Do not sync scheduler databases or credentials through Git.
+Store the approved task prompt in the private profile repository so every computer can recreate the task after a fresh opt-in. Do not sync scheduler databases or credentials through Git.
 
 ## Codex / ChatGPT desktop
 
 ChatGPT Scheduled tasks can run recurring work in the background. Desktop tasks can work with local projects, but the computer must be on, the app must be running, and the folder must remain available. The CLI and IDE extension can prepare and test prompts but do not provide the Scheduled management interface.
 
-Create the task in ChatGPT desktop or web:
+After explicit opt-in, create the task in ChatGPT desktop or web:
 
 1. Test the complete report prompt in a normal task.
 2. Ask to create a weekly scheduled task.
@@ -37,7 +37,7 @@ Claude offers three distinct scheduling modes:
 - **Cloud Routine:** persistent on Anthropic-managed infrastructure; it uses fresh repository clones and configured connectors rather than arbitrary local files. Runs are autonomous, so scope repositories, network access, environment variables, and connectors narrowly.
 - **`/loop`:** session-scoped polling. It requires a running session and recurring loops expire after seven days, so it is not the right owner for a durable Monday review.
 
-For a local weekly review, open **Routines**, choose **New routine**, then **Local**. For a cloud review, create a Routine at `claude.ai/code/routines` or use `/schedule` in a current Claude Code CLI. Preview the prompt and access scope before saving.
+After explicit opt-in, for a local weekly review, open **Routines**, choose **New routine**, then **Local**. For a cloud review, create a Routine at `claude.ai/code/routines` or use `/schedule` in a current Claude Code CLI. Preview the prompt and access scope before saving.
 
 Official references: [Claude Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks), [Claude cloud Routines](https://code.claude.com/docs/en/web-scheduled-tasks), and [Claude session scheduling](https://code.claude.com/docs/en/scheduled-tasks).
 
@@ -60,7 +60,7 @@ The saved prompt should require the task to:
 
 1. Clone the private profile and its public submodule.
 2. Run the installer in preview mode, then approve the installation.
-3. Run the stored scheduling prompt in the chosen ecosystem.
+3. Run the stored scheduling prompt in the chosen ecosystem; it asks for a fresh opt-in first.
 4. Confirm the local paths, time zone, and data consent on that computer.
 5. Disable any older or duplicate report task.
 
@@ -73,4 +73,5 @@ Schedules are machine- or account-specific state. The repository carries the rep
 - No recommendations are applied automatically.
 - The output path is local and excluded from Git.
 - One scheduler owns the report.
+- Automated reviews remain disabled until the user explicitly opts in on this machine or account.
 - Missed or failed runs are visible and do not trigger retry loops.

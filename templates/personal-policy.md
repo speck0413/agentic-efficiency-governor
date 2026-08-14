@@ -40,7 +40,8 @@ Replace bracketed values, delete irrelevant sections, and keep this file private
 
 ## Reviews
 
-- Weekly review: [day, time, local time zone].
+- Automated reviews enabled: [no by default / yes after explicit opt-in].
+- Weekly review: [day, time, local time zone; leave unset when disabled].
 - Monthly trend window: [weeks].
 - Quarterly structural window: [weeks].
 - Scheduler owner: [Codex / Claude Desktop / Claude cloud / other].
